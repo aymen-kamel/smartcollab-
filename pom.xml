@@ -1,0 +1,33 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.smartcollab</groupId>
+    <artifactId>smartcollab-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>common</module>
+        <module>server-core</module>
+        <module>client-javafx</module>
+        <module>cursor-service</module>
+        <module>rmi-services</module>
+        <module>jms-workers</module>
+        <module>corba-modules</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <java.version>11</java.version>
+        <jackson.version>2.15.2</jackson.version>
+        <activemq.version>5.17.4</activemq.version>
+        <jacorb.version>3.9.0</jacorb.version>
+        <junit.version>5.9.2</junit.version>
+        <javafx.version>17.0.2</javafx.version>
+    </properties>
+</project>
+

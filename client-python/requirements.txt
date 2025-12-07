@@ -1,0 +1,7 @@
+# SmartCollab Python Client Requirements
+# Python 3.7+ required
+# tkinter is included with Python standard library
+
+# No external dependencies required for basic functionality
+# All networking uses standard library (socket, threading, json)
+
